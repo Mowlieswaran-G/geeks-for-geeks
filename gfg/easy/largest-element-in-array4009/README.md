@@ -25,9 +25,9 @@ Explanation: There is only one element which is the largest.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.7 s  
+**Runtime:** 0.64 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-28T06:47:58.899Z  
+**Submitted:** 2026-12-28T07:11:48.828Z  
 
 ```java
 class Solution {
